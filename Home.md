@@ -1,6 +1,10 @@
 hcc-esp8266: MQTT Edge Device Firmware
 ==
 
+Before anything else: make sure you check [[Hardware Compatibility Notes]].
+
+***
+
 A few useful links:
 
 - Home Climate Control project ([home](http://homeclimatecontrol.com/), [GitHub](https://github.com/home-climate-control/dz))  - these two will be tightly related, but loosely coupled, for the foreseeable future.
